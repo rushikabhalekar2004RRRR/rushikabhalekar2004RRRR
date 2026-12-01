@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Rushika Bhalekar 👋
 
-<!--
-**rushikabhalekar2004RRRR/rushikabhalekar2004RRRR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | BCA Graduate
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst passionate about working with data, identifying patterns, and generating meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have completed Data Analytics training and an internship, where I developed practical knowledge of data analysis and visualization.
+
+### 🛠️ Technical Skills
+- **Excel:** Data Cleaning, Pivot Tables, Charts, Dashboards
+- **SQL:** Queries, Joins, Subqueries, CTEs
+- **Power BI:** Data Visualization, Power Query, DAX (Learning)
+- **Python:** Basics, Data Analysis (Learning)
+
+### 📊 Projects
+**Fashion Store Sales Analysis**
+- Cleaned and analyzed sales data using Microsoft Excel.
+- Created Pivot Tables, charts, and an interactive dashboard.
+- Identified sales trends and business insights.
+
+[View My Project](https://github.com/rushikabhalekar2004RRRR/data-analytics-portfolio)
+
+### 🎓 Certifications
+- Data Analytics – NMD 
+- Data Visualisation: Empowering Business with Effective Insights – Tata | Forage
+
+
+### 📫 Connect With Me
+- **Location:** Pune, Maharashtra, India
+- **GitHub:** [rushikabhalekar2004RRRR](https://github.com/rushikabhalekar2004RRRR)
